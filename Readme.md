@@ -28,9 +28,6 @@ Azure Site Recovery (ASR) is Microsoft’s **Disaster Recovery as a Service (DRa
 I’ve implemented Azure Site Recovery (ASR) using **Infrastructure as Code (IaC)** with **Terraform** to automate deployment and configuration.  
 This approach helps maintain **repeatability, control, and compliance** across environments.
 
-🔗 **Here’s the source code repository:**  
-[👉 https://github.com/dhinesh58/Azure-Site-Recovery-for-VM-.git](#)
-
 ---
 
 ## Summary
@@ -44,5 +41,6 @@ By combining **ASR + Terraform**, we can ensure:
 - Automated deployment  
 - Consistent configuration  
 - Easy recovery testing and maintenance  
+
 
 ---
